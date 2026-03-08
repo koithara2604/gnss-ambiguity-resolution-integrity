@@ -1,0 +1,8 @@
+# MATLAB
+*.asv
+*.autosave
+*.mex*
+*.fig~
+*.slxc
+*.pcode
+*.mdl.autosave
